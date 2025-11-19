@@ -1,1 +1,1 @@
-# Laboratorio6
+# Laboratorio 6 uso de GIT y github para un repositorio público 
